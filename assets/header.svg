@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Diaa Eddine Abouameur - AI and Data Engineering">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.52" stop-color="#17102f"/>
+      <stop offset="1" stop-color="#062a35"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#22d3ee" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <circle cx="1050" cy="50" r="175" fill="#22d3ee" opacity="0.06"/>
+  <circle cx="110" cy="290" r="205" fill="#7c3aed" opacity="0.09"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="2" opacity="0.55">
+    <path d="M40 235 C175 155 245 265 390 195 S640 135 770 205 1020 235 1160 135"/>
+    <path d="M40 252 C190 190 275 285 420 220 S650 175 800 232 1020 255 1160 190" opacity="0.35"/>
+  </g>
+  <g fill="#22d3ee" filter="url(#glow)">
+    <circle cx="390" cy="195" r="4"/><circle cx="770" cy="205" r="4"/><circle cx="1160" cy="135" r="4"/>
+  </g>
+  <rect x="82" y="58" width="7" height="129" rx="3.5" fill="url(#accent)"/>
+  <text x="115" y="115" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="1">DIAA EDDINE ABOUAMEUR</text>
+  <text x="117" y="158" fill="#22d3ee" font-family="Consolas, monospace" font-size="22" letter-spacing="2">AI &amp; DATA ENGINEERING</text>
+  <text x="117" y="195" fill="#a9b7c6" font-family="Segoe UI, Arial, sans-serif" font-size="18">Computer Vision  •  Generative AI  •  Data Science</text>
+  <g transform="translate(925 222)" font-family="Consolas, monospace" font-size="15">
+    <rect width="195" height="38" rx="19" fill="#0d1117" stroke="#22d3ee" stroke-opacity="0.65"/>
+    <circle cx="24" cy="19" r="6" fill="#22d3ee"/>
+    <text x="42" y="25" fill="#dbeafe">BUILD • LEARN • CREATE</text>
+  </g>
+</svg>

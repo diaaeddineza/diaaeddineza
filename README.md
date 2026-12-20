@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:6d28d9,100:06b6d4&height=220&section=header&text=Diaa%20Eddine%20Abouameur&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20Data%20Engineering%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%20Generative%20AI&descAlignY=58&descSize=18" alt="Header" />
+<img width="100%" src="./assets/header.svg" alt="Diaa Eddine Abouameur — AI and Data Engineering" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=800&lines=Building+intelligent+systems+with+data;Turning+ideas+into+useful+AI+projects;Always+learning%2C+always+building" alt="Typing introduction" />
 
@@ -67,6 +67,6 @@ I'm **Diaa Eddine Abouameur**, an AI and Data Engineering student passionate abo
 
 ### Let's build something intelligent together.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:6d28d9,100:0d1117&height=120&section=footer" alt="Footer" />
+<img width="100%" src="./assets/footer.svg" alt="Profile footer" />
 
 </div>
