@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Diaa Eddine Abouameur - AI and Data Engineering">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Diae-Eddine Abouameur - AI and Data Engineering">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0d1117"/>
@@ -29,7 +29,7 @@
     <circle cx="390" cy="195" r="4"/><circle cx="770" cy="205" r="4"/><circle cx="1160" cy="135" r="4"/>
   </g>
   <rect x="82" y="58" width="7" height="129" rx="3.5" fill="url(#accent)"/>
-  <text x="115" y="115" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="1">DIAA EDDINE ABOUAMEUR</text>
+  <text x="115" y="115" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="1">DIAE-EDDINE ABOUAMEUR</text>
   <text x="117" y="158" fill="#22d3ee" font-family="Consolas, monospace" font-size="22" letter-spacing="2">AI &amp; DATA ENGINEERING</text>
   <text x="117" y="195" fill="#a9b7c6" font-family="Segoe UI, Arial, sans-serif" font-size="18">Computer Vision  •  Generative AI  •  Data Science</text>
   <g transform="translate(925 222)" font-family="Consolas, monospace" font-size="15">
